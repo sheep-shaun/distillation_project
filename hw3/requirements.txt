@@ -1,0 +1,3 @@
+-r ../hw2/requirements.txt
+onnx==1.17.0
+onnxruntime==1.22.1
